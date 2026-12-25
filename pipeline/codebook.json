@@ -1,0 +1,83 @@
+{
+ "instruction": "Label one public post about splitting expenses. Judge only what the post says. Pick the ONE theme that best explains what helps or stops a shared expense from being fully settled. If the post is only general praise, a price, login or billing complaint, or is not about shared expenses, use NONE. Quote the exact words that decided it.",
+ "themes": [
+  {
+   "id": "PAYWALL",
+   "name": "Free version limits adding expenses",
+   "stage": "Add",
+   "def": "The review says that adding or splitting expenses is limited, delayed or charged: daily limits, ads or waits before adding, or needing Pro to add. If it only says Pro is expensive or the free version is bad, use the last option."
+  },
+  {
+   "id": "ADD",
+   "name": "Hard to add an expense, refund or person",
+   "stage": "Add",
+   "def": "Too much effort or errors when entering an expense, scanning a bill, adding a refund or income, or getting someone into the group."
+  },
+  {
+   "id": "TRUST",
+   "name": "Balance looks wrong or can't be checked",
+   "stage": "Agree",
+   "def": "Amounts or entries are wrong, missing or unexplained, others can change them, or people can't see how a total was reached."
+  },
+  {
+   "id": "FIND",
+   "name": "Can't find or open what is owed",
+   "stage": "Agree",
+   "def": "The amount may be right, but people can't easily see or open what is pending."
+  },
+  {
+   "id": "CHASE",
+   "name": "Needs reminders, or has to ask for money",
+   "stage": "Ask",
+   "def": "Wants reminders or notifications about pending payments, or finds asking for money awkward or tiring."
+  },
+  {
+   "id": "WAIT",
+   "name": "The person who owes delays",
+   "stage": "Pay",
+   "def": "Someone knows they owe and still does not pay, forgets, or can't pay yet."
+  },
+  {
+   "id": "BATCH",
+   "name": "The group settles later, or takes turns paying",
+   "stage": "Pay",
+   "def": "People agree to let balances run: settling at month end, or the next person pays next time."
+  },
+  {
+   "id": "PAY",
+   "name": "Wants to pay from inside the app",
+   "stage": "Pay",
+   "def": "The balance is in one app and the payment is in another. People ask for UPI, a payment app or a bank link."
+  },
+  {
+   "id": "STUCK",
+   "name": "Paying inside the app fails or holds the money",
+   "stage": "Pay",
+   "def": "Someone tries to pay or be paid through the tracker and it fails, is delayed, capped, goes to the wrong account, or is not offered in their country."
+  },
+  {
+   "id": "CONFIRM",
+   "name": "Settling up is not recorded or controlled properly",
+   "stage": "Close",
+   "def": "Paid but still open, settled by mistake or by the wrong person, no sign-off, no part payment, can't settle one expense or across groups, or settled entries stay in the list."
+  },
+  {
+   "id": "SMOOTH",
+   "name": "Settling up is easy",
+   "stage": "Settled",
+   "def": "Says settling, getting paid back or avoiding money fights works well, even inside general praise."
+  },
+  {
+   "id": "TRACK",
+   "name": "Praise for tracking or splitting only",
+   "stage": "Not about settling",
+   "def": "Likes recording or splitting expenses, and says nothing about settling."
+  },
+  {
+   "id": "NONE",
+   "name": "Nothing about splitting or settling",
+   "stage": "Not about settling",
+   "def": "Only general praise, price, billing, login, crashes or design."
+  }
+ ]
+}

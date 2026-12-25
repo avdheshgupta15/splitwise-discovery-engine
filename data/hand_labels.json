@@ -1,0 +1,245 @@
+{
+ "by": "the labeller",
+ "date": "2026-12-25",
+ "note": "Read from the labeller's screenshots. Blank = the labeller felt no theme fits. the labeller asked for help on some items and got theme meanings, made-up examples and paraphrases, never the engine's label.",
+ "labels": {
+  "397": "",
+  "661": "CHASE",
+  "176": "TRUST",
+  "644": "TRUST",
+  "586": "NONE",
+  "3203": "TRUST",
+  "3470": "",
+  "270": "TRACK",
+  "255": "TRACK",
+  "469": "NONE",
+  "337": "PAY",
+  "312": "FIND",
+  "525": "ADD",
+  "537": "NONE",
+  "3249": "",
+  "300": "",
+  "3358": "NONE",
+  "648": "PAY",
+  "414": "NONE",
+  "736": "WAIT"
+ },
+ "blank_reason": {
+  "397": "Its about privacy",
+  "3470": "Who pay next expense should be added",
+  "3249": "Paid entry should be archived",
+  "300": "cross balance settlement needed"
+ },
+ "engine_at_check": {
+  "397": "CONFIRM",
+  "661": "CHASE",
+  "176": "TRUST",
+  "644": "TRUST",
+  "586": "SMOOTH",
+  "3203": "FIND",
+  "3470": "BATCH",
+  "270": "SMOOTH",
+  "255": "TRACK",
+  "469": "PAYWALL",
+  "337": "PAY",
+  "312": "CHASE",
+  "525": "ADD",
+  "537": "PAYWALL",
+  "3249": "TRUST",
+  "300": "CONFIRM",
+  "3358": "ADD",
+  "648": "PAY",
+  "414": "NONE",
+  "736": "WAIT"
+ },
+ "round2": {
+  "note": "Read from the labeller's screenshots, taken after pressing Show agreement.",
+  "items": [
+   {
+    "n": 831,
+    "you": "TRACK",
+    "was": "TRACK",
+    "why": ""
+   },
+   {
+    "n": 3253,
+    "you": "CONFIRM",
+    "was": "TRUST",
+    "why": ""
+   },
+   {
+    "n": 3008,
+    "you": "CONFIRM",
+    "was": "CONFIRM",
+    "why": ""
+   },
+   {
+    "n": 3449,
+    "you": "PAYWALL",
+    "was": "PAYWALL",
+    "why": ""
+   },
+   {
+    "n": 895,
+    "you": "NONE",
+    "was": "NONE",
+    "why": ""
+   },
+   {
+    "n": 529,
+    "you": "TRUST",
+    "was": "TRUST",
+    "why": ""
+   },
+   {
+    "n": 4058,
+    "you": "ADD",
+    "was": "ADD",
+    "why": ""
+   },
+   {
+    "n": 3128,
+    "you": "SMOOTH",
+    "was": "SMOOTH",
+    "why": ""
+   },
+   {
+    "n": 423,
+    "you": "CHASE",
+    "was": "CHASE",
+    "why": ""
+   },
+   {
+    "n": 828,
+    "you": "PAY",
+    "was": "PAY",
+    "why": ""
+   }
+  ]
+ },
+ "round3": {
+  "note": "Pasted by the labeller from Copy my labels. Simple random sample, seed 2026, drawn once from 1497 of the 1553 reviews read. Left out: 30 already hand checked, and those quoted on the page (their theme is visible).",
+  "items": [
+   {
+    "n": 401,
+    "you": "TRACK",
+    "was": "TRACK",
+    "why": ""
+   },
+   {
+    "n": 824,
+    "you": "TRACK",
+    "was": "TRACK",
+    "why": ""
+   },
+   {
+    "n": 3247,
+    "you": "TRUST",
+    "was": "TRUST",
+    "why": ""
+   },
+   {
+    "n": 3268,
+    "you": "ADD",
+    "was": "ADD",
+    "why": ""
+   },
+   {
+    "n": 3551,
+    "you": "PAYWALL",
+    "was": "PAYWALL",
+    "why": ""
+   },
+   {
+    "n": 366,
+    "you": "NONE",
+    "was": "NONE",
+    "why": ""
+   },
+   {
+    "n": 622,
+    "you": "TRACK",
+    "was": "TRACK",
+    "why": ""
+   },
+   {
+    "n": 3455,
+    "you": "ADD",
+    "was": "ADD",
+    "why": ""
+   },
+   {
+    "n": 3498,
+    "you": "PAYWALL",
+    "was": "PAYWALL",
+    "why": ""
+   },
+   {
+    "n": 3361,
+    "you": "TRUST",
+    "was": "TRUST",
+    "why": ""
+   },
+   {
+    "n": 3068,
+    "you": "NONE",
+    "was": "NONE",
+    "why": ""
+   },
+   {
+    "n": 3395,
+    "you": "",
+    "was": "STUCK",
+    "why": "Chose \"No theme fits\""
+   },
+   {
+    "n": 3342,
+    "you": "PAYWALL",
+    "was": "PAYWALL",
+    "why": ""
+   },
+   {
+    "n": 4103,
+    "you": "CONFIRM",
+    "was": "CONFIRM",
+    "why": ""
+   },
+   {
+    "n": 3222,
+    "you": "TRUST",
+    "was": "TRUST",
+    "why": ""
+   },
+   {
+    "n": 3424,
+    "you": "PAYWALL",
+    "was": "PAYWALL",
+    "why": ""
+   },
+   {
+    "n": 3111,
+    "you": "NONE",
+    "was": "TRACK",
+    "why": ""
+   },
+   {
+    "n": 658,
+    "you": "TRACK",
+    "was": "TRACK",
+    "why": ""
+   },
+   {
+    "n": 151,
+    "you": "TRACK",
+    "was": "TRACK",
+    "why": ""
+   },
+   {
+    "n": 3483,
+    "you": "PAYWALL",
+    "was": "PAYWALL",
+    "why": ""
+   }
+  ]
+ }
+}

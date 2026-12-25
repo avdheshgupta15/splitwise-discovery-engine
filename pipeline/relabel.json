@@ -1,0 +1,269 @@
+{
+ "why": "Rules tightened after the labeller's first check (9 of 16 matched). Every label the new rules touch was reread and changed here; earlier labels stay in label.py and label_play.py.",
+ "changes": {
+  "456": [
+   "PAYWALL",
+   "NONE"
+  ],
+  "460": [
+   "PAYWALL",
+   "NONE"
+  ],
+  "501": [
+   "PAYWALL",
+   "NONE"
+  ],
+  "509": [
+   "PAYWALL",
+   "NONE"
+  ],
+  "534": [
+   "PAYWALL",
+   "NONE"
+  ],
+  "537": [
+   "PAYWALL",
+   "NONE"
+  ],
+  "554": [
+   "PAYWALL",
+   "NONE"
+  ],
+  "612": [
+   "PAYWALL",
+   "NONE"
+  ],
+  "674": [
+   "PAYWALL",
+   "NONE"
+  ],
+  "743": [
+   "PAYWALL",
+   "NONE"
+  ],
+  "847": [
+   "PAYWALL",
+   "NONE"
+  ],
+  "962": [
+   "PAYWALL",
+   "NONE"
+  ],
+  "3022": [
+   "PAYWALL",
+   "NONE"
+  ],
+  "3200": [
+   "PAYWALL",
+   "NONE"
+  ],
+  "3275": [
+   "PAYWALL",
+   "NONE"
+  ],
+  "3276": [
+   "PAYWALL",
+   "NONE"
+  ],
+  "3294": [
+   "PAYWALL",
+   "NONE"
+  ],
+  "3327": [
+   "PAYWALL",
+   "NONE"
+  ],
+  "3370": [
+   "PAYWALL",
+   "NONE"
+  ],
+  "3376": [
+   "PAYWALL",
+   "NONE"
+  ],
+  "3393": [
+   "PAYWALL",
+   "NONE"
+  ],
+  "3439": [
+   "PAYWALL",
+   "NONE"
+  ],
+  "3451": [
+   "PAYWALL",
+   "NONE"
+  ],
+  "3463": [
+   "PAYWALL",
+   "NONE"
+  ],
+  "3464": [
+   "PAYWALL",
+   "NONE"
+  ],
+  "3472": [
+   "PAYWALL",
+   "NONE"
+  ],
+  "3474": [
+   "PAYWALL",
+   "NONE"
+  ],
+  "3487": [
+   "PAYWALL",
+   "NONE"
+  ],
+  "3493": [
+   "PAYWALL",
+   "NONE"
+  ],
+  "3506": [
+   "PAYWALL",
+   "NONE"
+  ],
+  "3512": [
+   "PAYWALL",
+   "NONE"
+  ],
+  "3520": [
+   "PAYWALL",
+   "NONE"
+  ],
+  "3526": [
+   "PAYWALL",
+   "NONE"
+  ],
+  "3546": [
+   "PAYWALL",
+   "NONE"
+  ],
+  "3572": [
+   "PAYWALL",
+   "NONE"
+  ],
+  "3583": [
+   "PAYWALL",
+   "NONE"
+  ],
+  "3592": [
+   "PAYWALL",
+   "NONE"
+  ],
+  "3593": [
+   "PAYWALL",
+   "NONE"
+  ],
+  "3613": [
+   "PAYWALL",
+   "NONE"
+  ],
+  "3618": [
+   "PAYWALL",
+   "NONE"
+  ],
+  "481": [
+   "PAYWALL",
+   "NONE"
+  ],
+  "490": [
+   "PAYWALL",
+   "NONE"
+  ],
+  "544": [
+   "PAYWALL",
+   "NONE"
+  ],
+  "679": [
+   "PAYWALL",
+   "NONE"
+  ],
+  "700": [
+   "PAYWALL",
+   "NONE"
+  ],
+  "3296": [
+   "PAYWALL",
+   "NONE"
+  ],
+  "3552": [
+   "PAYWALL",
+   "NONE"
+  ],
+  "4070": [
+   "PAYWALL",
+   "NONE"
+  ],
+  "848": [
+   "PAYWALL",
+   "FIND"
+  ],
+  "3570": [
+   "PAYWALL",
+   "STUCK"
+  ],
+  "179": [
+   "TRACK",
+   "SMOOTH"
+  ],
+  "186": [
+   "NONE",
+   "SMOOTH"
+  ],
+  "261": [
+   "TRACK",
+   "SMOOTH"
+  ],
+  "328": [
+   "TRACK",
+   "SMOOTH"
+  ],
+  "3007": [
+   "TRACK",
+   "SMOOTH"
+  ],
+  "801": [
+   "NONE",
+   "SMOOTH"
+  ],
+  "189": [
+   "NONE",
+   "CONFIRM"
+  ],
+  "3042": [
+   "TRACK",
+   "CONFIRM"
+  ],
+  "3197": [
+   "TRACK",
+   "CONFIRM"
+  ],
+  "3183": [
+   "TRACK",
+   "CONFIRM"
+  ],
+  "3249": [
+   "TRUST",
+   "CONFIRM"
+  ],
+  "3216": [
+   "TRACK",
+   "CONFIRM"
+  ],
+  "4087": [
+   "TRACK",
+   "CONFIRM"
+  ],
+  "3207": [
+   "TRACK",
+   "CONFIRM"
+  ],
+  "3214": [
+   "TRACK",
+   "CONFIRM"
+  ],
+  "414": [
+   "NONE",
+   "ADD"
+  ]
+ }
+}
